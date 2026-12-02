@@ -127,17 +127,6 @@ RELASI = [
 ]
 UJUNG = {'1': 'ERmandOne', '0..1': 'ERzeroToOne', '1..*': 'ERoneToMany', '0..*': 'ERzeroToMany'}
 
-LEGENDA = (
-    '<b>Notasi</b> (Hoffer EER, relasi crow\'s foot)<br>'
-    'Lingkaran <b>d</b> = disjoint, <b>o</b> = overlapping. Garis ganda dari supertype = completeness '
-    'total, garis tunggal = partial. Label di garis supertype = discriminator.<br>'
-    'Kotak bergaris ganda = entitas lemah. Garis relasi utuh = identifying, putus-putus = non-identifying.<br>'
-    '[x] = atribut turunan, a(b, c) = atribut komposit, U = unique.<br>'
-    'Garis untuk FK pencatat (id_pegawai di MUTASI_STOK, PEMBAYARAN, TUTUP_KAS; id_cabang di PEMBAYARAN) '
-    'tidak digambar agar diagram terbaca; FK tetap tertulis di atributnya. AUDIT_LOG mencatat perubahan '
-    'banyak tabel, jadi tidak punya FK.'
-)
-
 # Columns are 290 px apart: 210 px boxes and an 80 px corridor for edges.
 C = [40, 330, 620, 910, 1200, 1490, 1780]
 
@@ -171,7 +160,6 @@ TATA = {
         },
         'gaya': {('PEMASOK', 'RESTOCK'): 'exitX=1;exitY=0.5;entryX=1;entryY=0.5;'},
         'label': {('DETAIL_PENJUALAN', 'TUKAR'): 0.75, ('DETAIL_PENJUALAN', 'MUTASI_JUAL'): 0.5},
-        'catatan': [(LEGENDA, (40, 1090, 520, 170))],
     },
     'PIHAK': {
         'pos': {
@@ -330,6 +318,7 @@ def cek(path=KELUAR):
             ganda = 'shape=link' in garis.get('style', '')
             assert ganda == total, '%s/%s: garis total=%s' % (nama, sup, ganda)
     utuh_sel = {c.get('id') for c in utuh}
+    assert not [i for i in utuh_sel if i and i.startswith('n')], 'EERD utuh tidak boleh berisi teks catatan'
     for sup in HIERARKI_HARAP:
         assert 'h_' + sup in utuh_sel, 'hierarki %s tidak ada di EERD utuh' % sup
 

@@ -143,7 +143,11 @@ Bab 4 membahas lapis 2.
 
 #### EERD
 
-Notasi Hoffer (Modern Database Management): lingkaran **d** berarti disjoint, **o** berarti overlapping, garis ganda dari supertype berarti completeness total, garis tunggal berarti partial. Relasi memakai crow's foot. Atribut dalam `[ ]` adalah atribut turunan, dan kotak bergaris ganda adalah entitas lemah. File sumber: [`eerd/eerd.drawio`](eerd/eerd.drawio).
+Notasi Hoffer (Modern Database Management): lingkaran **d** berarti disjoint, **o** berarti overlapping, garis ganda dari supertype berarti completeness total, garis tunggal berarti partial. Relasi memakai crow's foot. Garis relasi utuh berarti identifying, putus-putus berarti non-identifying. Label di garis supertype adalah discriminator. Atribut dalam `[ ]` adalah atribut turunan, `a(b, c)` adalah atribut komposit, `U` berarti unique, dan kotak bergaris ganda adalah entitas lemah.
+
+Beberapa garis FK pencatat tidak digambar agar diagram tetap terbaca: `id_pegawai` di MUTASI_STOK, PEMBAYARAN, dan TUTUP_KAS, serta `id_cabang` di PEMBAYARAN. FK tersebut tetap tertulis di atribut entitasnya. AUDIT_LOG mencatat perubahan banyak tabel sehingga tidak punya FK.
+
+File sumber diagram (format draw.io, 4 halaman): [`eerd/eerd.drawio`](eerd/eerd.drawio). Buka di [app.diagrams.net](https://app.diagrams.net) atau draw.io desktop.
 
 ![EERD utuh Endar Footwear](eerd/png/eerd-utuh.png)
 

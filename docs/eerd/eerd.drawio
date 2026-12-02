@@ -287,9 +287,6 @@
         <mxCell id="r23" value="ditutup" edge="1" parent="1" source="e_CABANG" target="e_TUTUP_KAS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
           <mxGeometry as="geometry" relative="1" />
         </mxCell>
-        <mxCell id="n0" value="&lt;b&gt;Notasi&lt;/b&gt; (Hoffer EER, relasi crow's foot)&lt;br&gt;Lingkaran &lt;b&gt;d&lt;/b&gt; = disjoint, &lt;b&gt;o&lt;/b&gt; = overlapping. Garis ganda dari supertype = completeness total, garis tunggal = partial. Label di garis supertype = discriminator.&lt;br&gt;Kotak bergaris ganda = entitas lemah. Garis relasi utuh = identifying, putus-putus = non-identifying.&lt;br&gt;[x] = atribut turunan, a(b, c) = atribut komposit, U = unique.&lt;br&gt;Garis untuk FK pencatat (id_pegawai di MUTASI_STOK, PEMBAYARAN, TUTUP_KAS; id_cabang di PEMBAYARAN) tidak digambar agar diagram terbaca; FK tetap tertulis di atributnya. AUDIT_LOG mencatat perubahan banyak tabel, jadi tidak punya FK." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;whiteSpace=wrap;">
-          <mxGeometry as="geometry" x="40" y="1090" width="520" height="170" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
