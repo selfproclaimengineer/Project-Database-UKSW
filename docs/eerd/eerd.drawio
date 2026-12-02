@@ -1,0 +1,508 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="scripts/eerd.py">
+  <diagram name="EERD utuh" id="EERD_utuh">
+    <mxGraphModel grid="0" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_PIHAK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PIHAK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;nama&lt;br&gt;telepon&lt;br&gt;is_pegawai&lt;br&gt;is_pelanggan&lt;br&gt;is_pemasok" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="40" width="210" height="119" />
+        </mxCell>
+        <mxCell id="e_TRANSAKSI" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TRANSAKSI&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;is_penjualan&lt;br&gt;is_treatment&lt;br&gt;subtotal&lt;br&gt;potongan&lt;br&gt;total&lt;br&gt;status&lt;br&gt;catatan&lt;br&gt;id_permintaan &lt;font color=&quot;#808080&quot;&gt;U&lt;/font&gt;&lt;br&gt;[status_bayar]&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pelanggan &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="40" width="210" height="227" />
+        </mxCell>
+        <mxCell id="e_PEMBAYARAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEMBAYARAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pembayaran&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;nominal&lt;br&gt;metode&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1490" y="40" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_AUDIT_LOG" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;AUDIT_LOG&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_log&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;tabel&lt;br&gt;aksi&lt;br&gt;sebelum&lt;br&gt;sesudah&lt;br&gt;pengguna" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1780" y="40" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_PEGAWAI" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEGAWAI&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;alamat&lt;br&gt;role&lt;br&gt;pin_hash&lt;br&gt;pin_salt&lt;br&gt;aktif&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="290" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_PELANGGAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PELANGGAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;saldo_cuci_awal&lt;br&gt;dibuat" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="290" width="210" height="78" />
+        </mxCell>
+        <mxCell id="e_PEMASOK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEMASOK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="290" width="210" height="52" />
+        </mxCell>
+        <mxCell id="e_ABSENSI" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;ABSENSI&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_absensi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;text-decoration:underline dashed&quot;&gt;tanggal&lt;/span&gt; &lt;font color=&quot;#808080&quot;&gt;partial key&lt;/font&gt;&lt;br&gt;jam_masuk&lt;br&gt;jam_keluar&lt;br&gt;shift&lt;br&gt;[terlambat]&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;shape=ext;double=1;margin=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="430" width="210" height="158" />
+        </mxCell>
+        <mxCell id="e_PENGELOLA" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PENGELOLA&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="540" width="210" height="52" />
+        </mxCell>
+        <mxCell id="e_PENGELUARAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PENGELUARAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pengeluaran&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;tanggal&lt;br&gt;nominal&lt;br&gt;deskripsi&lt;br&gt;[disetujui]&lt;br&gt;[sumber]&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;disetujui_oleh &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="660" width="210" height="160" />
+        </mxCell>
+        <mxCell id="e_CABANG" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;CABANG&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_cabang&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;nama&lt;br&gt;alamat&lt;br&gt;telepon&lt;br&gt;kota&lt;br&gt;instagram&lt;br&gt;aktif&lt;br&gt;lokasi(lat, lng, radius_m)" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="680" width="210" height="146" />
+        </mxCell>
+        <mxCell id="e_TUTUP_KAS" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TUTUP_KAS&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_cabang&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;text-decoration:underline dashed&quot;&gt;tanggal&lt;/span&gt; &lt;font color=&quot;#808080&quot;&gt;partial key&lt;/font&gt;&lt;br&gt;kas_seharusnya&lt;br&gt;kas_fisik&lt;br&gt;[selisih]&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;shape=ext;double=1;margin=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="920" width="210" height="131" />
+        </mxCell>
+        <mxCell id="e_NOTA_PENJUALAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;NOTA_PENJUALAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;is_po" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="400" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_PRE_ORDER" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PRE_ORDER&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;waktu_serah" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="580" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_NOTA_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;NOTA_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;[status_nota]" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1490" y="400" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_DETAIL_PENJUALAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;DETAIL_PENJUALAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_detail&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;qty&lt;br&gt;harga_satuan&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_varian &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;ref_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="560" width="210" height="119" />
+        </mxCell>
+        <mxCell id="e_ITEM_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;ITEM_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_item&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;merek&lt;br&gt;warna&lt;br&gt;ukuran&lt;br&gt;tali&lt;br&gt;status&lt;br&gt;estimasi_selesai&lt;br&gt;gratis&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1490" y="560" width="210" height="160" />
+        </mxCell>
+        <mxCell id="e_DETAIL_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;DETAIL_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_detail&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;harga&lt;br&gt;id_item &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_jenis &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1490" y="800" width="210" height="92" />
+        </mxCell>
+        <mxCell id="e_JENIS_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;JENIS_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_jenis&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;nama &lt;font color=&quot;#808080&quot;&gt;U&lt;/font&gt;&lt;br&gt;kategori&lt;br&gt;harga&lt;br&gt;harga_bebas&lt;br&gt;durasi_menit&lt;br&gt;aktif" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1780" y="780" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_ARTIKEL" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;ARTIKEL&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_artikel&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;kategori&lt;br&gt;merek &lt;font color=&quot;#808080&quot;&gt;U&lt;/font&gt;&lt;br&gt;nama &lt;font color=&quot;#808080&quot;&gt;U&lt;/font&gt;&lt;br&gt;harga_jual&lt;br&gt;potongan&lt;br&gt;aktif&lt;br&gt;[harga_akhir]" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="800" width="210" height="146" />
+        </mxCell>
+        <mxCell id="e_VARIAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;VARIAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_varian&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;&lt;span style=&quot;text-decoration:underline dashed&quot;&gt;ukuran&lt;/span&gt; &lt;font color=&quot;#808080&quot;&gt;partial key&lt;/font&gt;&lt;br&gt;aktif&lt;br&gt;[stok per cabang]&lt;br&gt;id_artikel &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;shape=ext;double=1;margin=4;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="800" width="210" height="118" />
+        </mxCell>
+        <mxCell id="e_MUTASI_STOK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;MUTASI_STOK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;qty&lt;br&gt;jenis&lt;br&gt;id_varian &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="1000" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_RESTOCK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;RESTOCK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;harga_beli&lt;br&gt;id_pemasok &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="1260" width="210" height="78" />
+        </mxCell>
+        <mxCell id="e_OPNAME" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;OPNAME&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;alasan" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="1260" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_TRANSFER" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TRANSFER&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_cabang_lawan &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="1260" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_MUTASI_JUAL" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;MUTASI_JUAL&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1490" y="1260" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_TUKAR" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TUKAR&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1780" y="1260" width="210" height="65" />
+        </mxCell>
+        <mxCell id="h_PIHAK" value="o" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="420.0" y="199" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_PIHAK" value="is_pegawai, is_pelanggan, is_pemasok" edge="1" parent="1" source="e_PIHAK" target="h_PIHAK" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PEGAWAI" value="is_pegawai" edge="1" parent="1" source="h_PIHAK" target="e_PEGAWAI" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PELANGGAN" value="is_pelanggan" edge="1" parent="1" source="h_PIHAK" target="e_PELANGGAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PEMASOK" value="is_pemasok" edge="1" parent="1" source="h_PIHAK" target="e_PEMASOK" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_PEGAWAI" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="130.0" y="462" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_PEGAWAI" value="role" edge="1" parent="1" source="e_PEGAWAI" target="h_PEGAWAI" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PEGAWAI_PENGELOLA" value="owner, manager" edge="1" parent="1" source="h_PEGAWAI" target="e_PENGELOLA" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_TRANSAKSI" value="o" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="1290.0" y="307" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_TRANSAKSI" value="is_penjualan, is_treatment" edge="1" parent="1" source="e_TRANSAKSI" target="h_TRANSAKSI" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_TRANSAKSI_NOTA_PENJUALAN" value="is_penjualan" edge="1" parent="1" source="h_TRANSAKSI" target="e_NOTA_PENJUALAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_TRANSAKSI_NOTA_TREATMENT" value="is_treatment" edge="1" parent="1" source="h_TRANSAKSI" target="e_NOTA_TREATMENT" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_NOTA_PENJUALAN" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="1000.0" y="505" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_NOTA_PENJUALAN" value="is_po" edge="1" parent="1" source="e_NOTA_PENJUALAN" target="h_NOTA_PENJUALAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_NOTA_PENJUALAN_PRE_ORDER" value="is_po" edge="1" parent="1" source="h_NOTA_PENJUALAN" target="e_PRE_ORDER" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_MUTASI_STOK" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="1290.0" y="1172" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_MUTASI_STOK" value="jenis" edge="1" parent="1" source="e_MUTASI_STOK" target="h_MUTASI_STOK" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_RESTOCK" value="restock" edge="1" parent="1" source="h_MUTASI_STOK" target="e_RESTOCK" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_OPNAME" value="opname" edge="1" parent="1" source="h_MUTASI_STOK" target="e_OPNAME" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_MUTASI_JUAL" value="jual" edge="1" parent="1" source="h_MUTASI_STOK" target="e_MUTASI_JUAL" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_TRANSFER" value="transfer" edge="1" parent="1" source="h_MUTASI_STOK" target="e_TRANSFER" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_TUKAR" value="tukar" edge="1" parent="1" source="h_MUTASI_STOK" target="e_TUKAR" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r0" value="menempatkan" edge="1" parent="1" source="e_CABANG" target="e_PEGAWAI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="270" y="700" />
+              <mxPoint x="270" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1" value="mencatat" edge="1" parent="1" source="e_PEGAWAI" target="e_ABSENSI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="300" y="330" />
+              <mxPoint x="300" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" value="tempat" edge="1" parent="1" source="e_CABANG" target="e_ABSENSI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r3" value="terjadi di" edge="1" parent="1" source="e_CABANG" target="e_TRANSAKSI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1140" y="700" />
+              <mxPoint x="1140" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4" value="melayani" edge="1" parent="1" source="e_PEGAWAI" target="e_TRANSAKSI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="20" y="330" />
+              <mxPoint x="20" y="20" />
+              <mxPoint x="1260" y="20" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5" value="melakukan" edge="1" parent="1" source="e_PELANGGAN" target="e_TRANSAKSI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1170" y="355" />
+              <mxPoint x="1170" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6" value="dibayar" edge="1" parent="1" source="e_TRANSAKSI" target="e_PEMBAYARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r7" value="berisi" edge="1" parent="1" source="e_NOTA_PENJUALAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r8" value="dijual" edge="1" parent="1" source="e_VARIAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r9" value="ditukar" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;exitX=1;exitY=0.3;entryX=1;entryY=0.7;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1440" y="595.7" />
+              <mxPoint x="1440" y="643.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r10" value="berisi" edge="1" parent="1" source="e_NOTA_TREATMENT" target="e_ITEM_TREATMENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r11" value="mendapat" edge="1" parent="1" source="e_ITEM_TREATMENT" target="e_DETAIL_TREATMENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r12" value="dipakai" edge="1" parent="1" source="e_JENIS_TREATMENT" target="e_DETAIL_TREATMENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r13" value="memiliki" edge="1" parent="1" source="e_ARTIKEL" target="e_VARIAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r14" value="bergerak" edge="1" parent="1" source="e_VARIAN" target="e_MUTASI_STOK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r15" value="lokasi" edge="1" parent="1" source="e_CABANG" target="e_MUTASI_STOK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="580" y="820" />
+              <mxPoint x="580" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r16" value="memasok" edge="1" parent="1" source="e_PEMASOK" target="e_RESTOCK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="860" y="315" />
+              <mxPoint x="860" y="1290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r17" value="mengurangi stok" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_MUTASI_JUAL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" x="0.5">
+            <Array as="points">
+              <mxPoint x="1460" y="660" />
+              <mxPoint x="1460" y="1292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r18" value="mengembalikan" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_TUKAR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" x="0.75">
+            <Array as="points">
+              <mxPoint x="1380" y="750" />
+              <mxPoint x="1745" y="750" />
+              <mxPoint x="1745" y="1292" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r19" value="cabang lawan" edge="1" parent="1" source="e_CABANG" target="e_TRANSFER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="600" y="790" />
+              <mxPoint x="600" y="1380" />
+              <mxPoint x="1305" y="1380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r20" value="terjadi di" edge="1" parent="1" source="e_CABANG" target="e_PENGELUARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r21" value="mencatat" edge="1" parent="1" source="e_PEGAWAI" target="e_PENGELUARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="20" y="400" />
+              <mxPoint x="20" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r22" value="menyetujui" edge="1" parent="1" source="e_PENGELOLA" target="e_PENGELUARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r23" value="ditutup" edge="1" parent="1" source="e_CABANG" target="e_TUTUP_KAS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n0" value="&lt;b&gt;Notasi&lt;/b&gt; (Hoffer EER, relasi crow's foot)&lt;br&gt;Lingkaran &lt;b&gt;d&lt;/b&gt; = disjoint, &lt;b&gt;o&lt;/b&gt; = overlapping. Garis ganda dari supertype = completeness total, garis tunggal = partial. Label di garis supertype = discriminator.&lt;br&gt;Kotak bergaris ganda = entitas lemah. Garis relasi utuh = identifying, putus-putus = non-identifying.&lt;br&gt;[x] = atribut turunan, a(b, c) = atribut komposit, U = unique.&lt;br&gt;Garis untuk FK pencatat (id_pegawai di MUTASI_STOK, PEMBAYARAN, TUTUP_KAS; id_cabang di PEMBAYARAN) tidak digambar agar diagram terbaca; FK tetap tertulis di atributnya. AUDIT_LOG mencatat perubahan banyak tabel, jadi tidak punya FK." vertex="1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="40" y="1090" width="520" height="170" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="PIHAK" id="PIHAK">
+    <mxGraphModel grid="0" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_PIHAK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PIHAK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;nama&lt;br&gt;telepon&lt;br&gt;is_pegawai&lt;br&gt;is_pelanggan&lt;br&gt;is_pemasok" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="40" width="210" height="119" />
+        </mxCell>
+        <mxCell id="e_PEGAWAI" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEGAWAI&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;alamat&lt;br&gt;role&lt;br&gt;pin_hash&lt;br&gt;pin_salt&lt;br&gt;aktif&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="290" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_PELANGGAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PELANGGAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;saldo_cuci_awal&lt;br&gt;dibuat" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="290" width="210" height="78" />
+        </mxCell>
+        <mxCell id="e_PEMASOK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEMASOK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="290" width="210" height="52" />
+        </mxCell>
+        <mxCell id="e_PENGELOLA" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PENGELOLA&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="540" width="210" height="52" />
+        </mxCell>
+        <mxCell id="e_PENGELUARAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PENGELUARAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pengeluaran&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;tanggal&lt;br&gt;nominal&lt;br&gt;deskripsi&lt;br&gt;[disetujui]&lt;br&gt;[sumber]&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;disetujui_oleh &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="680" width="210" height="160" />
+        </mxCell>
+        <mxCell id="e_RESTOCK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;RESTOCK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;harga_beli&lt;br&gt;id_pemasok &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="540" width="210" height="78" />
+        </mxCell>
+        <mxCell id="h_PIHAK" value="o" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="420.0" y="199" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_PIHAK" value="is_pegawai, is_pelanggan, is_pemasok" edge="1" parent="1" source="e_PIHAK" target="h_PIHAK" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PEGAWAI" value="is_pegawai" edge="1" parent="1" source="h_PIHAK" target="e_PEGAWAI" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PELANGGAN" value="is_pelanggan" edge="1" parent="1" source="h_PIHAK" target="e_PELANGGAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PIHAK_PEMASOK" value="is_pemasok" edge="1" parent="1" source="h_PIHAK" target="e_PEMASOK" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_PEGAWAI" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="130.0" y="462" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_PEGAWAI" value="role" edge="1" parent="1" source="e_PEGAWAI" target="h_PEGAWAI" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_PEGAWAI_PENGELOLA" value="owner, manager" edge="1" parent="1" source="h_PEGAWAI" target="e_PENGELOLA" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r16" value="memasok" edge="1" parent="1" source="e_PEMASOK" target="e_RESTOCK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r21" value="mencatat" edge="1" parent="1" source="e_PEGAWAI" target="e_PENGELUARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="20" y="400" />
+              <mxPoint x="20" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r22" value="menyetujui" edge="1" parent="1" source="e_PENGELOLA" target="e_PENGELUARAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="TRANSAKSI" id="TRANSAKSI">
+    <mxGraphModel grid="0" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_TRANSAKSI" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TRANSAKSI&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;is_penjualan&lt;br&gt;is_treatment&lt;br&gt;subtotal&lt;br&gt;potongan&lt;br&gt;total&lt;br&gt;status&lt;br&gt;catatan&lt;br&gt;id_permintaan &lt;font color=&quot;#808080&quot;&gt;U&lt;/font&gt;&lt;br&gt;[status_bayar]&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pelanggan &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="40" width="210" height="227" />
+        </mxCell>
+        <mxCell id="e_NOTA_PENJUALAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;NOTA_PENJUALAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;is_po" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="400" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_NOTA_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;NOTA_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;[status_nota]" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="400" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_PRE_ORDER" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PRE_ORDER&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_transaksi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;waktu_serah" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="580" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_DETAIL_PENJUALAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;DETAIL_PENJUALAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_detail&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;qty&lt;br&gt;harga_satuan&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_varian &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;ref_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="560" width="210" height="119" />
+        </mxCell>
+        <mxCell id="e_ITEM_TREATMENT" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;ITEM_TREATMENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_item&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;merek&lt;br&gt;warna&lt;br&gt;ukuran&lt;br&gt;tali&lt;br&gt;status&lt;br&gt;estimasi_selesai&lt;br&gt;gratis&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="560" width="210" height="160" />
+        </mxCell>
+        <mxCell id="h_TRANSAKSI" value="o" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="420.0" y="307" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_TRANSAKSI" value="is_penjualan, is_treatment" edge="1" parent="1" source="e_TRANSAKSI" target="h_TRANSAKSI" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_TRANSAKSI_NOTA_PENJUALAN" value="is_penjualan" edge="1" parent="1" source="h_TRANSAKSI" target="e_NOTA_PENJUALAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_TRANSAKSI_NOTA_TREATMENT" value="is_treatment" edge="1" parent="1" source="h_TRANSAKSI" target="e_NOTA_TREATMENT" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="h_NOTA_PENJUALAN" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="130.0" y="505" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_NOTA_PENJUALAN" value="is_po" edge="1" parent="1" source="e_NOTA_PENJUALAN" target="h_NOTA_PENJUALAN" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_NOTA_PENJUALAN_PRE_ORDER" value="is_po" edge="1" parent="1" source="h_NOTA_PENJUALAN" target="e_PRE_ORDER" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r7" value="berisi" edge="1" parent="1" source="e_NOTA_PENJUALAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r9" value="ditukar" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;exitX=1;exitY=0.3;entryX=1;entryY=0.7;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="570" y="595.7" />
+              <mxPoint x="570" y="643.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r10" value="berisi" edge="1" parent="1" source="e_NOTA_TREATMENT" target="e_ITEM_TREATMENT" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERoneToMany;startFill=0;endFill=0;startSize=10;endSize=10;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="MUTASI_STOK" id="MUTASI_STOK">
+    <mxGraphModel grid="0" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e_MUTASI_STOK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;MUTASI_STOK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;waktu&lt;br&gt;qty&lt;br&gt;jenis&lt;br&gt;id_varian &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_cabang &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_pegawai &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="40" width="210" height="132" />
+        </mxCell>
+        <mxCell id="e_CABANG" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;CABANG&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_cabang&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;nama&lt;br&gt;alamat&lt;br&gt;telepon&lt;br&gt;kota&lt;br&gt;instagram&lt;br&gt;aktif&lt;br&gt;lokasi(lat, lng, radius_m)" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="40" width="210" height="146" />
+        </mxCell>
+        <mxCell id="e_RESTOCK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;RESTOCK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;harga_beli&lt;br&gt;id_pemasok &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="300" width="210" height="78" />
+        </mxCell>
+        <mxCell id="e_OPNAME" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;OPNAME&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;alasan" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="330" y="300" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_MUTASI_JUAL" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;MUTASI_JUAL&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="300" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_TUKAR" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TUKAR&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="300" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_TRANSFER" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;TRANSFER&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_mutasi&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;&lt;br&gt;id_cabang_lawan &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1200" y="300" width="210" height="65" />
+        </mxCell>
+        <mxCell id="e_PEMASOK" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;PEMASOK&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_pihak&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK, FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="480" width="210" height="52" />
+        </mxCell>
+        <mxCell id="e_DETAIL_PENJUALAN" value="&lt;div style=&quot;text-align:center&quot;&gt;&lt;b&gt;DETAIL_PENJUALAN&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot;&gt;&lt;u&gt;id_detail&lt;/u&gt; &lt;font color=&quot;#808080&quot;&gt;PK&lt;/font&gt;&lt;br&gt;qty&lt;br&gt;harga_satuan&lt;br&gt;id_transaksi &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;id_varian &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;&lt;br&gt;ref_detail &lt;font color=&quot;#808080&quot;&gt;FK&lt;/font&gt;" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fontSize=11;fontFamily=Helvetica;strokeColor=#000000;fillColor=#FFFFFF;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="765" y="480" width="210" height="119" />
+        </mxCell>
+        <mxCell id="h_MUTASI_STOK" value="d" vertex="1" parent="1" style="ellipse;aspect=fixed;html=1;fontSize=14;fontStyle=1;strokeWidth=1.5;fillColor=#FFFFFF;strokeColor=#8A6220;fontColor=#8A6220;">
+          <mxGeometry as="geometry" x="710.0" y="212" width="30" height="30" />
+        </mxCell>
+        <mxCell id="hs_MUTASI_STOK" value="jenis" edge="1" parent="1" source="e_MUTASI_STOK" target="h_MUTASI_STOK" style="shape=link;width=4;endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=none;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_RESTOCK" value="restock" edge="1" parent="1" source="h_MUTASI_STOK" target="e_RESTOCK" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_OPNAME" value="opname" edge="1" parent="1" source="h_MUTASI_STOK" target="e_OPNAME" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_MUTASI_JUAL" value="jual" edge="1" parent="1" source="h_MUTASI_STOK" target="e_MUTASI_JUAL" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_TRANSFER" value="transfer" edge="1" parent="1" source="h_MUTASI_STOK" target="e_TRANSFER" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="hb_MUTASI_STOK_TUKAR" value="tukar" edge="1" parent="1" source="h_MUTASI_STOK" target="e_TUKAR" style="endArrow=none;html=1;strokeColor=#8A6220;fontSize=10;fontColor=#8A6220;labelBackgroundColor=#FFFFFF;edgeStyle=orthogonalEdgeStyle;rounded=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r9" value="ditukar" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_DETAIL_PENJUALAN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;exitX=1;exitY=0.3;entryX=1;entryY=0.7;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1005" y="515.7" />
+              <mxPoint x="1005" y="563.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r15" value="lokasi" edge="1" parent="1" source="e_CABANG" target="e_MUTASI_STOK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r16" value="memasok" edge="1" parent="1" source="e_PEMASOK" target="e_RESTOCK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r17" value="mengurangi stok" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_MUTASI_JUAL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r18" value="mengembalikan" edge="1" parent="1" source="e_DETAIL_PENJUALAN" target="e_TUKAR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="r19" value="cabang lawan" edge="1" parent="1" source="e_CABANG" target="e_TRANSFER" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;dashed=1;exitX=1;exitY=0.8;entryX=1;entryY=0.5;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1440" y="157" />
+              <mxPoint x="1440" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

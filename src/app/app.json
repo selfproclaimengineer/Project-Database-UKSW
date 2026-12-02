@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Endar",
+    "slug": "endar-footwear",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.endarfootwear.toko",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Lokasi dipakai untuk memastikan absen dilakukan di toko."
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Endar Footwear",
+      "shortName": "Endar",
+      "themeColor": "#e4572e",
+      "backgroundColor": "#ffffff",
+      "display": "standalone",
+      "lang": "id"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9b970826-8476-49a4-962c-78c2f02b5250"
+      }
+    },
+    "owner": "caeno",
+    "updates": {
+      "url": "https://u.expo.dev/9b970826-8476-49a4-962c-78c2f02b5250"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}

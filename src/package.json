@@ -1,0 +1,10 @@
+{
+  "name": "endar-footwear-system",
+  "private": true,
+  "scripts": {
+    "test": "node --test \"backend/test/*.test.js\"",
+    "dev:api": "node backend/dev-server.js",
+    "test:db": "node db/uji.js",
+    "db:muat": "node db/uji.js --muat"
+  }
+}

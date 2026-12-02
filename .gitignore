@@ -1,0 +1,7 @@
+node_modules/
+.clasp.json
+.clasprc.json
+.env*
+.vercel/
+__pycache__/
+~$*
