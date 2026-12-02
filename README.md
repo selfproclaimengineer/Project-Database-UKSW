@@ -27,7 +27,7 @@ npm test           # tes backend
 npm run test:db    # tes PostgreSQL (butuh PostgreSQL 18 lokal dan pgpass.conf)
 ```
 
-## Anggota
+## Anggota (Kelompok Sepatu Super)
 
 | Nama | NIM |
 |---|---|

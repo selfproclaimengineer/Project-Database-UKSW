@@ -3,7 +3,7 @@ title: Laporan Project
 nav_order: 1
 ---
 
-**Kelompok:** [PERLU DATA: nama atau nomor kelompok]  
+**Kelompok:** Sepatu Super  
 **Organisasi/Bisnis:** Endar Footwear dan Endar Treatments (toko sepatu dan jasa cuci sepatu, cabang Semarang dan Salatiga)
 
 ## Anggota Kelompok
@@ -60,7 +60,22 @@ Tidak termasuk:
 
 Data dikumpulkan dalam empat tahap.
 
-1. **Business rule awal.** [PERLU DATA: tanggal, tempat, dan narasumber wawancara pertama]. Hasilnya dokumen business rule BR-101 sampai BR-604 dalam enam kategori: kepegawaian, pelanggan, inventori, treatment, transaksi, dan keuangan.
+1. **Business rule awal.** Wawancara pertama dilakukan pada 9 Oktober 2026 pukul 10.00 di Endar Salatiga (Jl. Kemiri Bar. No. 34, Sidorejo, Salatiga) dengan narasumber Alvin Andrean, Manager Endar Salatiga. Hasilnya dokumen business rule BR-101 sampai BR-604 dalam enam kategori: kepegawaian, pelanggan, inventori, treatment, transaksi, dan keuangan, serta ERD awal yang dipresentasikan di kelas.
+
+   ![ERD awal dari presentasi pertama](img/erd-awal.png)
+
+   ERD awal ini adalah titik berangkat, bukan desain akhir. Tahap 2 dan 3 mengubahnya menjadi EERD di bab 3:
+
+   | ERD awal (20 tabel) | EERD akhir (27 entitas) |
+   |---|---|
+   | Tidak ada hierarki supertype/subtype. | Lima hierarki: PIHAK, TRANSAKSI, NOTA_PENJUALAN dengan PRE_ORDER, MUTASI_STOK, dan PEGAWAI dengan PENGELOLA. |
+   | PEGAWAI dan PELANGGAN tabel terpisah; pemasok hanya kolom `supplier` di BARANG_PREORDER. | PIHAK overlapping dengan subtype PEGAWAI, PELANGGAN, dan PEMASOK. |
+   | Tidak ada entitas cabang. | CABANG menjadi entitas; transaksi, stok, absensi, pengeluaran, dan tutup kas dicatat per cabang. |
+   | Kolom `stok` di VARIAN_PRODUK, ditambah tabel RESTOCK dan STOK_OPNAME yang terpisah. | Stok menjadi atribut turunan dari ledger MUTASI_STOK; restock, opname, transfer, jual, dan tukar menjadi subtype. |
+   | `jenis_transaksi` di TRANSAKSI dan tabel BARANG_PREORDER. | TRANSAKSI overlapping: NOTA_PENJUALAN dan NOTA_TREATMENT; PRE_ORDER subtype dari NOTA_PENJUALAN. |
+   | `status_pembayaran` disimpan di TRANSAKSI. | `[status_bayar]` dihitung dari total pembayaran (view `v_status_bayar`). |
+   | LAPORAN_BULANAN dan REKAPITULASI_HARIAN disimpan sebagai tabel. | Rekap dihitung dari data transaksi: view `v_daily_settlement` dan query Q2 sampai Q6. TUTUP_KAS hanya menyimpan kas fisik per cabang per hari. |
+   | AKUMULASI_CUCI menyimpan jumlah cuci. | Program reward ditunda (BR-203); yang disimpan hanya `pelanggan.saldo_cuci_awal` dan `item_treatment.gratis`. |
 2. **Data fisik toko.** Kelompok memotret nota penjualan, nota treatment, buku "Pembukuan Treatments", dan daftar harga treatment. Dari foto itu ditemukan hal yang tidak tertulis di business rule:
    - toko punya dua cabang sehingga stok dan transaksi harus dicatat per cabang;
    - pembayaran juga memakai EDC, selain tunai, QRIS, dan transfer;
